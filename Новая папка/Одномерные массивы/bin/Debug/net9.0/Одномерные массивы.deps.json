@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Одномерные массивы/1.0.0": {
+        "runtime": {
+          "Одномерные массивы.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Одномерные массивы/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
